@@ -22,7 +22,8 @@ out, tunes one, captures its BBFrames live and tells you what is inside: per str
 - All BBFrame, GSE and TS decoding is done by TransportScope's
   `Formats.Baseband` module; BasebandScope has no BBHEADER or GSE parser of its own.
 
-![BasebandScope.App on the fake tuner](docs/images/app-fake.png)
+<img width="2228" height="1354" alt="image" src="https://github.com/user-attachments/assets/ecc4da35-c4c6-4e8e-8d95-c56c643966a3" />
+
 
 ## Features
 
