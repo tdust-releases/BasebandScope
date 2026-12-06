@@ -1,5 +1,6 @@
 <p align="center">
-  <img src="docs/images/icon-256.png" width="96" alt="BasebandScope icon">
+  <img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/268145e2-4bc2-4366-ad2a-9b6f08dc1ef3" />
+
 </p>
 
 <h1 align="center">BasebandScope</h1>
